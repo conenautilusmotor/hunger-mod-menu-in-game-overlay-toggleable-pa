@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://conenautilusmotor.github.io/hunger-mod-menu-in-game-overlay-toggleable-pa/sitemap.xml
